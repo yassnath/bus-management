@@ -1,0 +1,10 @@
+{
+  "description": "Manage bus schedules, passenger bookings, seat assignments, boarding, and shift deposits with role-based tools for Indonesian cooperatives and staff.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
